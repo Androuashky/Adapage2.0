@@ -1,0 +1,171 @@
+@font-face {
+    font-family: Raleway;
+    src: url(/assets/fonts/Raleway-Regular.ttf);
+}
+
+@font-face {
+    font-family: Bebas Neue;
+    src: url(/assets/fonts/BebasNeue-Regular.ttf);
+}
+
+body{
+    margin: 0;
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.6rem;
+    padding-bottom: 0.6rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+}
+
+.navbar section h1 {
+    color: aliceblue;
+    font-family: Bebas Neue;
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-bottom: 0;
+}
+
+.navbar section p {
+    color: rgb(158, 121, 27);
+    font-family: Raleway;
+    font-size: 1rem;
+    font-weight: lighter;
+    margin-top: 0;
+}
+
+.navbarlogo {
+    display: flex;
+    align-items: center;
+}
+
+.navlink {
+    display: flex;
+    gap: 9%;
+}
+
+.navlink li {
+    list-style: none;
+    font-family: Bebas Neue;
+
+}
+
+.navlink a {
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 125%;
+    font-weight: bold;
+}
+
+#imagenav {
+    width:40px;
+    height: 70;
+    margin-right: 10%;
+}
+
+main {
+    flex: 1;
+}
+
+
+
+#active {
+    color: rgb(158, 121, 27);
+    font-weight: bolder;
+}
+
+.footernom {
+    margin-left: 5%;
+}
+
+.footernom h1{
+    color: aliceblue;
+    font-family: Bebas Neue;
+    font-size: 19px;
+    font-weight: bolder;
+    margin-bottom: 0;
+}
+
+.footernom p {
+    color: rgb(158, 121, 27);
+    font-family: Raleway;
+    font-size: 9px;
+    font-weight: lighter;
+    margin-top: 0;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.footerp {
+    color: aliceblue; 
+    font-family: Raleway;
+    font-size: 8px;
+    margin-right: 5%;
+    text-align: right;
+}
+
+.hr1 {
+   border: solid 1px rgb(158, 121, 27);
+   width: 60px; 
+   margin-left: 5%;
+}
+
+.top {
+    background-color: rgb(19, 18, 18);
+    padding-top: 7%;
+}
+
+.toph1h2 {
+    display: flex;
+    letter-spacing: 5px;
+    align-items: baseline;
+    transform: scaleY(1.4);
+    margin-left: 5%;
+}
+
+.top h1 {
+    color: aliceblue;
+    font-family: Bebas Neue;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 2%;
+    margin-top: 1%;
+}
+
+.top h2 {
+    color: rgb(158, 121, 27);
+    font-family: Bebas Neue;
+    font-size: 50px;
+    font-weight: bold;
+    margin-left: 0;
+    margin-bottom: 2%;
+    margin-top: 1%;
+}
+
+.top p {
+    color: rgb(158, 121, 27);
+    font-family: Raleway;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 2.5%;
+    margin-left: 5%;
+}
+
+.hr2 {
+    color:  rgb(158, 121, 27);
+    border: solid 0.3px;
+}
