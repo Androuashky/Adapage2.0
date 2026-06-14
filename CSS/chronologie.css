@@ -11,6 +11,8 @@
 body{
     margin: 0;
     background-color: black;
+    color: aliceblue;
+    font-family: raleway;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -42,7 +44,6 @@ body{
     margin-top: 0;
 }
 
-
 .navbarlogo {
     display: flex;
     align-items: center;
@@ -66,20 +67,16 @@ body{
     font-weight: bold;
 }
 
-@media (max-width: 600px) {
-  .navlink a { font-size: 0.9rem; }
-}
 
 #imagenav {
-    width:40px;
-    height: 60px;
+    width: 2.5rem;      
+    height: 3.8rem;    
     margin-right: 10%;
 }
 
 main {
     flex: 1;
 }
-
 
 
 #active {
@@ -91,40 +88,45 @@ main {
     margin-left: 5%;
 }
 
-.footernom h1{
+.footernom h1 {
     color: aliceblue;
     font-family: Bebas Neue;
-    font-size: 19px;
+    font-size: 1.2rem;
     font-weight: bolder;
     margin-bottom: 0;
 }
-
+ 
 .footernom p {
     color: rgb(158, 121, 27);
     font-family: Raleway;
-    font-size: 9px;
+    font-size: 0.6rem;
     font-weight: lighter;
     margin-top: 0;
 }
-
+ 
 footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
-
+    border-top: 1px solid rgb(65, 65, 65);
 }
-
+ 
 .footerp {
-    color: aliceblue; 
+    color: aliceblue;
     font-family: Raleway;
-    font-size: 8px;
+    font-size: 0.5rem;
     margin-right: 5%;
     text-align: right;
 }
 
+.footerp a{
+    text-decoration: none;
+    color: inherit;
+}
+
 .hr1 {
    border: solid 1px rgb(158, 121, 27);
-   width: 60px; 
+   width: 3.75rem; 
    margin-left: 5%;
 }
 
@@ -135,7 +137,7 @@ footer {
 
 .toph1h2 {
     display: flex;
-    letter-spacing: 5px;
+    letter-spacing: 0.313rem;
     align-items: baseline;
     transform: scaleY(1.4);
     margin-left: 5%;
@@ -144,7 +146,7 @@ footer {
 .top h1 {
     color: aliceblue;
     font-family: Bebas Neue;
-    font-size: 50px;
+    font-size: 3.125rem;
     font-weight: bold;
     margin-bottom: 2%;
     margin-top: 1%;
@@ -153,7 +155,7 @@ footer {
 .top h2 {
     color: rgb(158, 121, 27);
     font-family: Bebas Neue;
-    font-size: 50px;
+    font-size: 3.125rem;
     font-weight: bold;
     margin-left: 0;
     margin-bottom: 2%;
@@ -163,8 +165,8 @@ footer {
 .top p {
     color: rgb(158, 121, 27);
     font-family: Raleway;
-    font-size: 13px;
-    letter-spacing: 2px;
+    font-size: 0.8rem;
+    letter-spacing: 0.125rem;
     margin-top: 0;
     margin-bottom: 2.5%;
     margin-left: 5%;
@@ -172,5 +174,222 @@ footer {
 
 .hr2 {
     color:  rgb(158, 121, 27);
-    border: solid 0.3px;
+    border: solid 0.019rem;
+}
+
+.h1bis {
+    font-family: Bebas Neue;
+    letter-spacing: 1px;
+    margin-left: 10%;
+    margin-top: 7%;
+    transform: scaleY(1.2);
+    font-size: 22px;
+}
+
+.hrbis {
+    color: rgb(158, 121, 27);
+    margin: 0 10% 0 10%;
+    width: 50px;
+}
+
+.timeline{
+    position: relative;
+    max-width: 1200px;
+    margin: 50px auto;
+}
+
+.container {
+    padding: 0.7rem 3.2rem;
+    position: relative;
+    width: 41%;
+}
+
+.bloc {
+    padding: 1.3rem 1.9rem;
+    position: relative;
+    background-color: rgb(37, 35, 32);
+    border-top: solid 0.4rem rgb(158, 121, 27);
+    border-right: solid 0.3rem transparent;
+    border-bottom: solid 0.3rem transparent;
+    border-left: solid 0.3rem transparent;
+
+    transition: border-color 0.4s ease-in-out, transform 0.4s ease-in-out;
+    
+}
+
+.bloc iframe {
+    width: 100%;
+    height: 12rem;
+    border-radius: 0.3rem;
+    margin-top: 0.5rem;
+}
+
+.bloc:hover {
+    border: solid 0.3rem rgb(79, 70, 49);
+    transform: translateY(-0.1rem)
+}
+
+
+.bloc h1 {
+    font-size: 1.5rem;
+    color: rgb(158, 121, 27);
+    font-family: Bebas Neue;
+    letter-spacing: 0.2rem;
+    font-weight: lighter;
+
+}
+
+.bloc h2 {
+    font-size: 1rem;
+    font-family: Raleway;
+    letter-spacing: 0.2rem;
+    font-weight: 800;
+    color: aliceblue;
+    transform: scaleY(1.2);
+    text-transform: uppercase;
+}
+
+.bloc p {
+    font-family: Raleway;
+    font-size: 0.9rem;
+    color: rgb(153, 157, 161);
+
+}
+
+.bloc h6 { 
+    color: rgb(158, 121, 27);
+    border: solid 0.1rem rgb(158, 121, 27);
+    padding: 1% 2% 1% 2%;
+}
+
+.bloc div {
+    display: flex;
+}
+
+.left-container {
+    left: 0;
+}
+
+.right-container {
+    left: 50%;
+}
+
+
+.container img {
+    width: 1.5rem;
+    height: 1.3rem;
+    position: absolute;
+    right: -0.9rem;
+    top: 2rem;
+    z-index: 10;
+    left: auto;
+    transform: none;
+}
+
+.right-container img {
+    width: 1.5rem;
+    height: 1.3rem;
+    position: absolute;
+    left: -0.75rem;
+    right: auto;
+    top: 2rem;
+    z-index: 10;
+    transform: none;
+}
+
+.timeline::after {
+    content:'';
+    position: absolute;
+    width: 6px;
+    height:100%;
+    top:0;
+    left: 50%;
+    margin-left: -3px;
+    z-index: -1;
+    background-color: rgb(158, 121, 27);
+}
+
+@media (min-width: 1440px) {
+    .bloc {
+        padding: 1.8rem 2.5rem;
+    }
+    .bloc p {
+        font-size: 1.05rem;
+        line-height: 1.8;
+    }
+    .bloc h1 { font-size: 1.8rem; }
+    .bloc h2 { font-size: 1.1rem; }
+    .bloc h6 { font-size: 0.9rem; }
+    .container {
+        padding: 0.7rem 4rem;
+    }
+    .h1bis { font-size: 1.7rem; }
+    .top h1, .top h2 { font-size: 4rem; }
+    .timeline {
+        max-width: 85rem;
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1199px) {
+    .bloc p { font-size: 0.85rem; }
+    .bloc h1 { font-size: 1.3rem; }
+    .container {
+        padding: 0.7rem 2rem;
+    }
+    .timeline {
+        margin: 2rem 2%;
+    }
+}
+
+@media (max-width: 600px) {
+    .navlink a { font-size: 0.85rem; }
+
+    .bloc h1 { font-size: 1.1rem; }
+    .bloc h2 { font-size: 0.5rem; }
+    .bloc p  { font-size: 0.75rem; line-height: 1.6; }
+    .bloc h6 { font-size: 0.5rem; }
+
+    .container,
+    .left-container,
+    .right-container {
+        left: 0;
+        width: auto;
+        padding: 0.6rem 1rem 0.6rem 3rem;
+        margin-bottom: 0.5rem;
+        box-sizing: border-box;
+    }
+
+
+    .bloc {
+        width: 100%;
+        padding: 0.9rem 1rem;
+        box-sizing: border-box;
+    }
+
+    .container img,
+    .right-container img {
+        left: 0.5rem; 
+        right: auto;
+        transform: none;
+        top: 2rem;
+    }
+
+    .timeline {
+        margin: 1.5rem 0;
+    }
+
+    .timeline::after {
+        left: 1.2rem;
+        margin-left: 0;
+        width: 0.25rem;
+    }
+
+    .top h1, .top h2 { font-size: 2.2rem; }
+    .h1bis { font-size: 1.1rem; margin-left: 5%;}
+    .hrbis { margin-left: 5%; margin-right: 5%; }
+
+    .bloc iframe {
+        width: 100%;
+        height: 9rem;
+    }
 }

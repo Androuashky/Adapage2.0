@@ -62,10 +62,7 @@ body {
     font-size: 1.3rem;
     font-weight: bold;
 }
- 
-@media (max-width: 600px) {
-    .navlink a { font-size: 0.9rem; }
-}
+
  
 #imagenav {
     width: 2.5rem;      
@@ -117,6 +114,11 @@ footer {
     text-align: right;
 }
  
+.footerp a{
+    text-decoration: none;
+    color: inherit;
+}
+
 .imagefond {
     background-image: url(/assets/images/sawano\ background.jpeg);
     background-size: cover;
@@ -156,7 +158,8 @@ footer {
     flex-wrap: wrap;
 }
  
-.imagefond button {
+.imagefond a {
+    display: inline-block;
     color: rgb(158, 121, 27);
     font-family: Bebas Neue;
     font-size: 0.7rem;     
@@ -167,6 +170,7 @@ footer {
     margin-top: 1.3rem;     
     margin-bottom: 1.3rem;  
     letter-spacing: 0.1rem; 
+    text-decoration: none;
 }
  
 .accueil {
@@ -175,11 +179,6 @@ footer {
     text-align: center;
     padding-top: 1.9rem;   
     padding-left: 2.2rem; 
-}
- 
-.accueilbutton a {
-    color: inherit;
-    text-decoration: none;
 }
  
 .accueil h1 {
@@ -232,3 +231,123 @@ footer {
     font-size: 1rem; 
     margin: 0;
 } 
+
+@media (max-width: 600px) {
+ 
+    .navbar {
+        padding: 0.6rem 1rem;
+    }
+ 
+    .navlink a { font-size: 0.85rem; }
+ 
+    #imagenav { width: 2rem; height: 3rem; }
+ 
+ 
+    .accueil {
+        flex-direction: column;
+        gap: 0;
+        padding-top: 1.5rem;
+        padding-left: 1.2rem;
+    }
+ 
+    .accueil h1 { font-size: 2.2rem; }
+    .accueil h2 { font-size: 1.8rem; }
+ 
+    .imagefond h6 {
+        font-size: 0.7rem;
+        padding-left: 1.2rem;
+    }
+ 
+    .imagefond hr {
+        margin-left: 1.2rem;
+        width: 4rem;
+    }
+ 
+    .imagefond p {
+        font-size: 0.8rem;
+        width: 85%;
+        padding-left: 1.2rem;
+        margin-top: 1.2rem;
+        letter-spacing: 0.05rem;
+    }
+ 
+    .imagefond a {
+        margin-left: 1.2rem;
+        font-size: 0.65rem;
+        padding: 0.5rem;
+    }
+ 
+    .containeraccueil {
+        justify-content: flex-end;
+        margin-right: 0;
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+ 
+    .bloc {
+        width: 8rem;
+        height: 8rem;
+    }
+ 
+    .bloc h3 { font-size: 2rem; }
+    .bloc p  { font-size: 0.8rem; }
+}
+
+@media (min-width: 601px) and (max-width: 1199px) {
+ 
+ 
+    .accueil h1 { font-size: 2.8rem; }
+    .accueil h2 { font-size: 2.2rem; }
+ 
+    .imagefond p {
+        font-size: 0.9rem;
+        width: 60%;
+    }
+ 
+    .bloc {
+        width: 8.5rem;
+        height: 8.5rem;
+    }
+ 
+    .bloc h3 { font-size: 2.2rem; }
+    .bloc p  { font-size: 0.9rem; }
+}
+
+@media (min-width: 1440px) {
+ 
+    .navlink a { font-size: 1.5rem; }
+
+    .accueil h1 { font-size: 4.5rem; }
+    .accueil h2 { font-size: 3.5rem; }
+    .accueil { gap: 1.2rem; padding-top: 3rem; padding-left: 3rem; }
+ 
+    .imagefond h6 { font-size: 1.1rem; padding-left: 3rem; }
+    .imagefond hr { margin-left: 3rem; width: 8rem; }
+ 
+    .imagefond p {
+        font-size: 1.2rem;
+        width: 45%;
+        padding-left: 3rem;
+        margin-top: 3rem;
+        line-height: 1.9;
+    }
+ 
+    .imagefond a {
+        font-size: 0.85rem;
+        padding: 0.8rem 1.2rem;
+        margin-left: 3rem;
+    }
+ 
+    .containeraccueil {
+        gap: 1.8rem;
+        margin-right: 4%;
+    }
+ 
+    .bloc {
+        width: 11rem;
+        height: 11rem;
+    }
+ 
+    .bloc h3 { font-size: 3rem; }
+    .bloc p  { font-size: 1.1rem; }
+}
