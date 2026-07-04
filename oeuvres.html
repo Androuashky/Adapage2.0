@@ -5,6 +5,7 @@
         <link rel="stylesheet" href="/CSS/oeuvres.css">
         <title> Sawano Hiroyuki</title>
         <link rel="icon" href="/assets/images/sawano portrait black.jpeg">
+        <script src="script.js" defer></script>
     </head>
 
     <body>
@@ -46,388 +47,407 @@
             </div>
 
             <div class="buttontop">
-                <button id="active1" ><a href="oeuvres.html">TOUT</a></button>
-                <button><a href="oeuvres-anime.html">ANIME</a></button>
-                <button><a href="oeuvres-drama.html">DRAMA</a></button>
-                <button><a href="oeuvres-film.html">FILM</a></button>
-                <button><a href="oeuvre-jeux.html">JEUX VIDÉO</a></button>
+                <button class="active1" id ="pagetout">TOUT</button>
+                <button class="active1"  id="pageanime">ANIME</button>
+                <button class="active1"  id="pagedrama">DRAMA</button>
+                <button class="active1"  id="pagefilm">FILM</button>
+                <button class="active1"  id="pagejeu">JEUX VIDÉO</button>
             </div>
 
             <h1 class="h1bis">OEUVRES MARQUANTES</h1>
             <hr class="hrbis">
 
-            <section class="container">
+            <section id="tout" class="container">
 
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/02_attack_on_titan.jpg" alt="image">
-                        <p>2013</p>
-                        
-                    </div>
-
-                    <h2>ANIME</h2>
-                    <h3>進撃の巨人</h3>
-                    <h4>ATTACK ON TITAN - SAISON 1 À 3</h4>
-                    <p> Sa composition la plus iconique. Des thèmes épiques et oppressants 
-                        avec des titres cultes comme "YouSeeBIGGIRL" et "Eren the Coordinate". 
-                        Il co-compose la saison 4 avec Kohta Yamamoto.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>ORCHESTRAL</p>
-                        <p>ÉPIQUES</p>
-                        <p>CHORAL</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/01_86_eighty_six.jpg" alt="image">
-                        <p>2021</p>
-                        
-                    </div>
-
-                    <h2>ANIME</h2>
-                    <h3>86 エイティシックス</h3>
-                    <h4>EIGHTY SIX</h4>
-                    <p> Une maturité artistique exceptionnelle. La musique plus épurée 
-                        accompagne le destin de soldats oubliés, avec le titre "Avid" 
-                        (feat. mizuki) comme ending emblématique.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>ÉMOTIONNEL</p>
-                        <p>ÉPURÉ</p>
-                        <p>DRAMA</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/09_seven_deadly_sins.jpg" alt="image">
-                        <p>2014</p>
-                        
-                    </div>
-
-                    <h2>ANIME</h2>
-                    <h3>七つの大罪</h3>
-                    <h4>THE SEVEN DEADLY SINS</h4>
-                    <p> Une bande originale épique pour cette série de fantasy. Il 
-                        collabore également sur les saisons suivantes avec Kohta Yamamoto, 
-                        maintenant l'intensité musicale tout au long de la franchise.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>FANTASY</p>
-                        <p>ÉPIQUES</p>
-                        <p>ORCHESTRAL</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/10_solo_leveling.jpg" alt="image">
-                        <p>2024</p>
-                        
-                    </div>
-
-                    <h2>ANIME</h2>
-                    <h3>俺だけレベルアップな件</h3>
-                    <h4>SOLO LEVELING</h4>
-                    <p> Sa dernière grande production anime. L'opening "LEveL" en 
-                        collaboration avec le groupe TXT (Tomorrow X Together) cumule 
-                        des millions de vues. Une bande originale qui relance son statut 
-                        international.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>ACTION</p>
-                        <p>NZK</p>
-                        <p>POP</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/12_promare.jpg" alt="image">
-                        <p>2019</p>
-                        
-                    </div>
-
-                    <h2>FILM D'ANIMATION</h2>
-                    <h3>プロメア</h3>
-                    <h4>PROMARE</h4>
-                    <p> Film d'animation du studio Trigger sorti en 2019. Une bande 
-                        originale explosive et cinématique, saluée comme l'une de ses 
-                        meilleures œuvres. Les fans retrouvent immédiatement sa signature sonore 
-                        dès les premières notes.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>TRIGGER</p>
-                        <p>EXPLOSIF</p>
-                        <p>CINÉMATIQUE</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop">
-                        <img src="/assets/images/image oeuvres/07_gundam_hathaway.jpg" alt="image"> 
-                        <p>2021</p>
-                        
-                    </div>
-
-                    <h2>FILM D'ANIMATION</h2>
-                    <h3>機動戦士ガンダム 閃光のハサウェイ</h3>
-                    <h4>MOBILE SUIT GUNDAM: HATHAWAY</h4>
-                    <p> Film Gundam sorti en 2021, suite de la saga Universal Century. Il retrouve 
-                        l'univers Gundam avec une bande originale mature et orchestrale qui génère 
-                        plus de 524 millions de yens au box-office japonais dès le premier weekend.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>ORCHESTRAL</p>
-                        <p>GUNDAM</p>
-                        <p>SCI-FI</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/03_bubble.jpg" alt="image">
-                        <p>2022</p>
-                       
-                    </div>
-
-                    <h2>FILM D'ANIMATION</h2>
-                    <h3>バブル</h3>
-                    <h4>BUBBLE</h4>
-                    <p> Film d'animation Netflix sorti en 2022, réalisé par Tetsuro Araki. Une 
-                        bande originale poétique et contemplative dans un Tokyo recouvert de bulles, 
-                        montrant une nouvelle facette plus douce de son style.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>NETFLIX</p>
-                        <p>POÉTIQUE</p>
-                        <p>CONTEMPLATIF</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop">
-                        <img src="/assets/images/image oeuvres/15_tokyo_tower.jpg" alt="image"> 
-                        <p>2007</p>
-                        
-                    </div>
-
-                    <h2>FILM LIVE-ACTION</h2>
-                    <h3>東京タワー</h3>
-                    <h4>TOKYO TOWER</h4>
-                    <p> L'un de ses premiers films live-action en 2007, adapté du roman de 
-                        Lily Franky. Une composition intimiste et émotionnelle, bien différente 
-                        de ses grandes œuvres épiques, qui témoigne de son étendue musicale dès 
-                        ses débuts.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>LIVE-ACTION</p>
-                        <p>INTIMISTE</p>
-                        <p>DÉBUTS</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/11_team_medical_dragon.jpg" alt="image">
-                        <p>2006</p>
-                        
-                    </div>
-
-                    <h2>DRAMA TV</h2>
-                    <h3>医龍 Team Medical Dragon</h3>
-                    <h4>TEAM MEDICAL DRAGON</h4>
-                    <p> La toute première bande originale qui lui vaut une reconnaissance publique 
-                        au Japon. Ce drama médical est le vrai point de départ de sa carrière de 
-                        compositeur de bandes originales en 2006.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>MÉDICAL</p>
-                        <p>PREMIERS PAS</p>
-                        <p>2006</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/16_boss.jpg" alt="image">
-                        <p>2009</p>
-                        
-                    </div>
-
-                    <h2>DRAMA TV</h2>
-                    <h3>BOSS</h3>
-                    <h4>BOSS - SAISON 1 & 2</h4>
-                    <p> Drama policier japonais très populaire pour lequel il compose 
-                        les saisons 1 (2009) et 2 (2011). Une musique tendue et cinématique 
-                        qui affirme son style dramatique.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>POLICIER</p>
-                        <p>TENSION</p>
-                        <p>CINÉMATIQUE</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop">
-                        <img src="/assets/images/image oeuvres/08_my_girl.jpg" alt="image"> 
-                        <p>2009</p>
-                    </div>
-
-                    <h2>DRAMA TV</h2>
-                    <h3>マイガール</h3>
-                    <h4>MY GIRL</h4>
-                    <p> Un drama familial et émotionnel où Sawano démontre une sensibilité musicale 
-                        plus douce, loin de ses compositions épiques habituelles. Une preuve de sa 
-                        polyvalence artistique.
-                    </p>
-
-                    <div class="buttonbloc">
-                        <p>FAMILIAL</p>
-                        <p>ÉMOTIONNEL</p>
-                        <p>DOUX</p>
-                    </div>
-                </div>
-
-                <div class="bloc">
-
-                    <div class="bloctop"> 
-                        <img src="/assets/images/image oeuvres/04_crisis.jpg" alt="image">
-                        <p>2017</p>
-                        
-                    </div>
                 
-                    <h2>DRAMA TV</h2>
-                    <h3>CRISIS 公安機動捜査隊特捜班</h3>
-                    <h4>CRISIS — SPECIAL SECURITY SQUAD</h4>
-                    <p> Drama d'action et de sécurité publique composé en collaboration avec 
-                        Kohta Yamamoto. Une musique intense et moderne pour ce thriller japonais 
-                        sur les forces spéciales.
-                    </p>
+                    <article id="anime" class="">
 
-                    <div class="buttonbloc">
-                        <p>ACTION</p>
-                        <p>THRILLER</p>
-                        <p>YAMAMOTO</p>
-                    </div>
-                </div>
+                        <div class="bloc">
 
-                <div class="bloc">
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/02_attack_on_titan.jpg" alt="image">
+                                <p>2013</p>
+                                
+                            </div>
 
-                    <div class="bloctop">
-                        <img src="/assets/images/image oeuvres/14_xenoblade_X.jpg" alt="image"> 
-                        <p>2015</p>
+                            <h2>ANIME</h2>
+                            <h3>進撃の巨人</h3>
+                            <h4>ATTACK ON TITAN - SAISON 1 À 3</h4>
+                            <p> Sa composition la plus iconique. Des thèmes épiques et oppressants 
+                                avec des titres cultes comme "YouSeeBIGGIRL" et "Eren the Coordinate". 
+                                Il co-compose la saison 4 avec Kohta Yamamoto.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>ORCHESTRAL</p>
+                                <p>ÉPIQUES</p>
+                                <p>CHORAL</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/01_86_eighty_six.jpg" alt="image">
+                                <p>2021</p>
+                                
+                            </div>
+
+                            <h2>ANIME</h2>
+                            <h3>86 エイティシックス</h3>
+                            <h4>EIGHTY SIX</h4>
+                            <p> Une maturité artistique exceptionnelle. La musique plus épurée 
+                                accompagne le destin de soldats oubliés, avec le titre "Avid" 
+                                (feat. mizuki) comme ending emblématique.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>ÉMOTIONNEL</p>
+                                <p>ÉPURÉ</p>
+                                <p>DRAMA</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/09_seven_deadly_sins.jpg" alt="image">
+                                <p>2014</p>
+                                
+                            </div>
+
+                            <h2>ANIME</h2>
+                            <h3>七つの大罪</h3>
+                            <h4>THE SEVEN DEADLY SINS</h4>
+                            <p> Une bande originale épique pour cette série de fantasy. Il 
+                                collabore également sur les saisons suivantes avec Kohta Yamamoto, 
+                                maintenant l'intensité musicale tout au long de la franchise.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>FANTASY</p>
+                                <p>ÉPIQUES</p>
+                                <p>ORCHESTRAL</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/10_solo_leveling.jpg" alt="image">
+                                <p>2024</p>
+                                
+                            </div>
+
+                            <h2>ANIME</h2>
+                            <h3>俺だけレベルアップな件</h3>
+                            <h4>SOLO LEVELING</h4>
+                            <p> Sa dernière grande production anime. L'opening "LEveL" en 
+                                collaboration avec le groupe TXT (Tomorrow X Together) cumule 
+                                des millions de vues. Une bande originale qui relance son statut 
+                                international.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>ACTION</p>
+                                <p>NZK</p>
+                                <p>POP</p>
+                            </div>
+                        </div>
+
+                    </article>    
+
+
+                    <article id="film" class="">
+
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/12_promare.jpg" alt="image">
+                                <p>2019</p>
+                                
+                            </div>
+
+                            <h2>FILM D'ANIMATION</h2>
+                            <h3>プロメア</h3>
+                            <h4>PROMARE</h4>
+                            <p> Film d'animation du studio Trigger sorti en 2019. Une bande 
+                                originale explosive et cinématique, saluée comme l'une de ses 
+                                meilleures œuvres. Les fans retrouvent immédiatement sa signature sonore 
+                                dès les premières notes.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>TRIGGER</p>
+                                <p>EXPLOSIF</p>
+                                <p>CINÉMATIQUE</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop">
+                                <img src="/assets/images/image oeuvres/07_gundam_hathaway.jpg" alt="image"> 
+                                <p>2021</p>
+                                
+                            </div>
+
+                            <h2>FILM D'ANIMATION</h2>
+                            <h3>機動戦士ガンダム 閃光のハサウェイ</h3>
+                            <h4>MOBILE SUIT GUNDAM: HATHAWAY</h4>
+                            <p> Film Gundam sorti en 2021, suite de la saga Universal Century. Il retrouve 
+                                l'univers Gundam avec une bande originale mature et orchestrale qui génère 
+                                plus de 524 millions de yens au box-office japonais dès le premier weekend.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>ORCHESTRAL</p>
+                                <p>GUNDAM</p>
+                                <p>SCI-FI</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/03_bubble.jpg" alt="image">
+                                <p>2022</p>
+                            
+                            </div>
+
+                            <h2>FILM D'ANIMATION</h2>
+                            <h3>バブル</h3>
+                            <h4>BUBBLE</h4>
+                            <p> Film d'animation Netflix sorti en 2022, réalisé par Tetsuro Araki. Une 
+                                bande originale poétique et contemplative dans un Tokyo recouvert de bulles, 
+                                montrant une nouvelle facette plus douce de son style.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>NETFLIX</p>
+                                <p>POÉTIQUE</p>
+                                <p>CONTEMPLATIF</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop">
+                                <img src="/assets/images/image oeuvres/15_tokyo_tower.jpg" alt="image"> 
+                                <p>2007</p>
+                                
+                            </div>
+
+                            <h2>FILM LIVE-ACTION</h2>
+                            <h3>東京タワー</h3>
+                            <h4>TOKYO TOWER</h4>
+                            <p> L'un de ses premiers films live-action en 2007, adapté du roman de 
+                                Lily Franky. Une composition intimiste et émotionnelle, bien différente 
+                                de ses grandes œuvres épiques, qui témoigne de son étendue musicale dès 
+                                ses débuts.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>LIVE-ACTION</p>
+                                <p>INTIMISTE</p>
+                                <p>DÉBUTS</p>
+                            </div>
+                        </div>
+
+                    </article>
+                    
+                    
+                    <article id="drama" class="">
+                    
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/11_team_medical_dragon.jpg" alt="image">
+                                <p>2006</p>
+                                
+                            </div>
+
+                            <h2>DRAMA TV</h2>
+                            <h3>医龍 Team Medical Dragon</h3>
+                            <h4>TEAM MEDICAL DRAGON</h4>
+                            <p> La toute première bande originale qui lui vaut une reconnaissance publique 
+                                au Japon. Ce drama médical est le vrai point de départ de sa carrière de 
+                                compositeur de bandes originales en 2006.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>MÉDICAL</p>
+                                <p>PREMIERS PAS</p>
+                                <p>2006</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/16_boss.jpg" alt="image">
+                                <p>2009</p>
+                                
+                            </div>
+
+                            <h2>DRAMA TV</h2>
+                            <h3>BOSS</h3>
+                            <h4>BOSS - SAISON 1 & 2</h4>
+                            <p> Drama policier japonais très populaire pour lequel il compose 
+                                les saisons 1 (2009) et 2 (2011). Une musique tendue et cinématique 
+                                qui affirme son style dramatique.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>POLICIER</p>
+                                <p>TENSION</p>
+                                <p>CINÉMATIQUE</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop">
+                                <img src="/assets/images/image oeuvres/08_my_girl.jpg" alt="image"> 
+                                <p>2009</p>
+                            </div>
+
+                            <h2>DRAMA TV</h2>
+                            <h3>マイガール</h3>
+                            <h4>MY GIRL</h4>
+                            <p> Un drama familial et émotionnel où Sawano démontre une sensibilité musicale 
+                                plus douce, loin de ses compositions épiques habituelles. Une preuve de sa 
+                                polyvalence artistique.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>FAMILIAL</p>
+                                <p>ÉMOTIONNEL</p>
+                                <p>DOUX</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop"> 
+                                <img src="/assets/images/image oeuvres/04_crisis.jpg" alt="image">
+                                <p>2017</p>
+                                
+                            </div>
                         
-                    </div>
+                            <h2>DRAMA TV</h2>
+                            <h3>CRISIS 公安機動捜査隊特捜班</h3>
+                            <h4>CRISIS — SPECIAL SECURITY SQUAD</h4>
+                            <p> Drama d'action et de sécurité publique composé en collaboration avec 
+                                Kohta Yamamoto. Une musique intense et moderne pour ce thriller japonais 
+                                sur les forces spéciales.
+                            </p>
 
-                    <h2>JEU VIDÉO</h2>
-                    <h3>ゼノブレイドクロス</h3>
-                    <h4> XENOBLADE CHRONICLES X CD 1 & 2</h4>
-                    <p> SLes deux premiers disques de l'OST monumentale de 
-                        Xenoblade Chronicles X. Le CD 1 contient la suite orchestrale "0rCH-SUITE X" 
-                        en 11 mouvements. Le CD 2 explore les thèmes d'exploration de la planète Mira.
-                    </p>
+                            <div class="buttonbloc">
+                                <p>ACTION</p>
+                                <p>THRILLER</p>
+                                <p>YAMAMOTO</p>
+                            </div>
+                        </div>
 
-                    <div class="buttonbloc">
-                        <p>ORCHESTRAL</p>
-                        <p>ORCH-SUITE X</p>
-                        <p>28 TITRES</p>
-                    </div>
-                </div>
+                    </article>
 
-                <div class="bloc">
+                    <article id="jeu" class="">
 
-                    <div class="bloctop">
-                        <img src="/assets/images/image oeuvres/13_xenoblade_X_3.jpg" alt="image"> 
-                        <p>2015</p>
-                        
-                    </div>
+                        <div class="bloc">
 
-                    <h2>JEU VIDÉO</h2>
-                    <h3>ゼノブレイドクロス</h3>
-                    <h4> XENOBLADE CHRONICLES X CD 3 & 4</h4>
-                    <p> Les deux derniers disques incluent les thèmes de combat intenses 
-                        et le Bonus Disc avec les titres vocaux emblématiques comme "Black Tar" 
-                        et "Don't Worry" avec Aimee Blackschleger.
-                    </p>
+                            <div class="bloctop">
+                                <img src="/assets/images/image oeuvres/14_xenoblade_X.jpg" alt="image"> 
+                                <p>2015</p>
+                                
+                            </div>
 
-                    <div class="buttonbloc">
-                        <p>COMBAT</p>
-                        <p>VOCAL</p>
-                        <p>27 TITRES</p>
-                    </div>
+                            <h2>JEU VIDÉO</h2>
+                            <h3>ゼノブレイドクロス</h3>
+                            <h4> XENOBLADE CHRONICLES X CD 1 & 2</h4>
+                            <p> SLes deux premiers disques de l'OST monumentale de 
+                                Xenoblade Chronicles X. Le CD 1 contient la suite orchestrale "0rCH-SUITE X" 
+                                en 11 mouvements. Le CD 2 explore les thèmes d'exploration de la planète Mira.
+                            </p>
 
-                </div>
+                            <div class="buttonbloc">
+                                <p>ORCHESTRAL</p>
+                                <p>ORCH-SUITE X</p>
+                                <p>28 TITRES</p>
+                            </div>
+                        </div>
 
-                <div class="bloc">
+                        <div class="bloc">
 
-                    <div class="bloctop">
-                        <img src="/assets/images/image oeuvres/05_gundam_unicorn.jpg" alt="image">
-                        <p>2012</p>
-                        
-                    </div>
+                            <div class="bloctop">
+                                <img src="/assets/images/image oeuvres/13_xenoblade_X_3.jpg" alt="image"> 
+                                <p>2015</p>
+                                
+                            </div>
 
-                    <h2>JEU VIDÉO</h2>
-                    <h3>機動戦士ガンダムUC</h3>
-                    <h4>MOBILE SUIT GUNDAM UNICORN - JEU</h4>
-                    <p> Adaptation en jeu vidéo de la série OVA Gundam Unicorn. Il réutilise et adapte ses 
-                        compositions originales pour l'expérience interactive, créant une immersion musicale 
-                        fidèle à l'univers de la série.
-                    </p>
+                            <h2>JEU VIDÉO</h2>
+                            <h3>ゼノブレイドクロス</h3>
+                            <h4> XENOBLADE CHRONICLES X CD 3 & 4</h4>
+                            <p> Les deux derniers disques incluent les thèmes de combat intenses 
+                                et le Bonus Disc avec les titres vocaux emblématiques comme "Black Tar" 
+                                et "Don't Worry" avec Aimee Blackschleger.
+                            </p>
 
-                    <div class="buttonbloc">
-                        <p>GUNDAM</p>
-                        <p>MECHA</p>
-                        <p>ADAPTION</p>
-                    </div>
-                </div>
+                            <div class="buttonbloc">
+                                <p>COMBAT</p>
+                                <p>VOCAL</p>
+                                <p>27 TITRES</p>
+                            </div>
 
-                <div class="bloc">
+                        </div>
 
-                    <div class="bloctop">
-                        <img src="/assets/images/image oeuvres/06_kabaneri.jpg" alt="image"> 
-                        <p>2018</p>
-                        
-                    </div>
+                        <div class="bloc">
 
-                    <h2>JEU VIDÉO</h2>
-                    <h3>甲鉄城のカバネリ</h3>
-                    <h4>KABANERI OF THE IRON FORTTNESS - JEU</h4>
-                    <p> Adaptation en jeu mobile de l'anime Kabaneri, pour lequel il avait déjà composé la 
-                        bande originale de la série TV en 2016. Il reprend et enrichit ses thèmes pour l'expérience 
-                        de jeu.
-                    </p>
+                            <div class="bloctop">
+                                <img src="/assets/images/image oeuvres/05_gundam_unicorn.jpg" alt="image">
+                                <p>2012</p>
+                                
+                            </div>
 
-                    <div class="buttonbloc">
-                        <p>MOBILE</p>
-                        <p>ACTION</p>
-                        <p>STEAMPUNK</p>
-                    </div>
-                </div>
+                            <h2>JEU VIDÉO</h2>
+                            <h3>機動戦士ガンダムUC</h3>
+                            <h4>MOBILE SUIT GUNDAM UNICORN - JEU</h4>
+                            <p> Adaptation en jeu vidéo de la série OVA Gundam Unicorn. Il réutilise et adapte ses 
+                                compositions originales pour l'expérience interactive, créant une immersion musicale 
+                                fidèle à l'univers de la série.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>GUNDAM</p>
+                                <p>MECHA</p>
+                                <p>ADAPTION</p>
+                            </div>
+                        </div>
+
+                        <div class="bloc">
+
+                            <div class="bloctop">
+                                <img src="/assets/images/image oeuvres/06_kabaneri.jpg" alt="image"> 
+                                <p>2018</p>
+                                
+                            </div>
+
+                            <h2>JEU VIDÉO</h2>
+                            <h3>甲鉄城のカバネリ</h3>
+                            <h4>KABANERI OF THE IRON FORTTNESS - JEU</h4>
+                            <p> Adaptation en jeu mobile de l'anime Kabaneri, pour lequel il avait déjà composé la 
+                                bande originale de la série TV en 2016. Il reprend et enrichit ses thèmes pour l'expérience 
+                                de jeu.
+                            </p>
+
+                            <div class="buttonbloc">
+                                <p>MOBILE</p>
+                                <p>ACTION</p>
+                                <p>STEAMPUNK</p>
+                            </div>
+                        </div>
+
+                    </article>
 
 
             </section>

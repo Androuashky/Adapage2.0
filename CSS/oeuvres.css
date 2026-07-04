@@ -8,6 +8,10 @@
     src: url(/assets/fonts/BebasNeue-Regular.ttf);
 }
 
+.cache {
+    display: none;
+}
+
 body{
     margin: 0;
     background-color: black;
@@ -185,10 +189,10 @@ footer {
     margin-top: 5%;
 }
 
-.buttontop a {
+/* .buttontop a {
     color: inherit;
     text-decoration: none;
-}
+} */
 
 .buttontop button{
     color: rgb(226, 226, 226);
@@ -200,9 +204,9 @@ footer {
 }
 
 
-#active1 {
-    color: rgb(158, 121, 27);
-    border: solid 1px rgb(158, 121, 27);
+.active1 {
+    color: rgb(158, 121, 27) !important;
+    border: solid 1px rgb(158, 121, 27) !important;
 }
 
 .h1bis {
@@ -221,12 +225,15 @@ footer {
 }
 
 .container {
+    margin: 5% 10% 5% 10%;
+    
+}
+
+article {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
-    margin: 5% 10% 5% 10%;
     justify-content: space-between;
-    
 }
 
 .bloc { 
